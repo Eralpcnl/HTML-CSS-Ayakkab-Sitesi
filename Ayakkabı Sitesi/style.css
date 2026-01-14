@@ -1,0 +1,279 @@
+
+body{
+    bottom: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+.seleckt{
+    user-select: none;
+}
+
+.navbar{
+    border-bottom: 5px solid orangered;
+}
+.carousel-inner{
+    border-radius: 30px;
+}
+.nav-link{
+    font-family: 'Arial', sans-serif;
+    font-size: large;
+    font-weight: bold;
+    color: black;
+    transition: 0.5s !important;
+}
+.nav-link:hover{
+    font-weight: bold;
+    text-decoration: underline dashed;
+    color: red;
+}
+.a-class{
+    text-decoration: none;
+}
+.navbar-collapse{
+    justify-content: end;
+}
+
+h3{
+    color: red;
+}
+.container{
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+h2{
+    text-align: center;
+    text-transform: capitalize;
+    /* text-shadow: 8px 10px 8px; */
+}
+.alt-yazı{
+    text-align: center;
+    text-transform: capitalize;
+    font-size: large;
+    font-weight: bold;
+}
+.resimler{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding-top: 30px;
+    padding-bottom: 100px;
+}
+p{
+    font-weight:200;
+}
+.erkek1{
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px lightskyblue;
+    transition: transform 0.3s;
+}
+.erkek1:hover{
+    transform: scale(1.1);
+}
+.kadın1{
+    border-radius: 20px;
+    box-shadow: 0px 0px 50px pink;
+    transition: transform 0.3s;
+}
+.kadın1:hover{
+    transform: scale(1.1);
+}
+.button{
+    position: absolute;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    top: 80px;
+    right: 20px;
+    background-color: yellow;
+    border-radius: 5px;
+    border: #f7f7f7;
+}
+.footer{
+    position: absolute;
+    min-width: 100%;
+    background: #959595;
+    color: white;
+    padding: 50px;
+      
+}
+/* li{
+    display: grid;
+    list-style: none;
+    grid-template-columns: 500px 500px;
+    margin-bottom: 30px;
+    text-decoration: underline;
+} */
+.button2{
+    position: relative;
+    font-size: 16px;
+    font-weight: bold;
+    display: flex;
+    border-radius: 30px;
+    background-color: lightgreen;
+    color: black;
+    align-items: center;
+    border: none;
+    gap: 3px;
+    z-index: 1;
+    height: 30px;
+}
+.konum{
+    position: relative;
+    justify-items: flex-end;
+    margin-right: 15px;
+    bottom: 20px;
+}
+.container{
+    text-align: center;
+}
+.kadın-model{
+    background-color: white;
+    border: none;
+}
+
+.slidebar{
+    border: 5px solid;
+    position: absolute;
+    width: 500px;
+}
+
+/* #d1,
+#d2,
+.d3{
+    display: grid;
+    grid-template-columns: 1fr;
+    line-height: 50px;
+    text-decoration: none;
+    color: red;
+    position: relative;
+    right: 0;
+} */
+
+.bar{
+    border: 5px solid;
+    position: relative;
+    font-size: 20px;
+    display: grid;
+    width: 500px;
+}
+
+#box1
+{
+    text-decoration: none;
+    font-size: 50px;
+    position: relative;
+}
+
+#box2{
+    text-decoration: none;
+    font-size: 50px;
+}
+
+#h2:hover{
+    color: black;
+}
+
+#ul{
+    text-decoration: none;
+    line-height: 5px;
+}
+.alt{
+    display: grid;
+    grid-template-columns: 100px 100px 100px;
+    gap: 200px;
+}
+.navbar{
+    background-color: whitesmoke  !important;
+}
+.foter1{
+    display: grid;
+    width: auto;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+#foters{
+    display: block;
+    cursor: default;
+    margin-bottom: 20px;
+}
+
+hr{
+    width: 300px;
+    margin: 5px 0;
+}
+#yazi:hover{
+    color: black;
+    cursor: default;
+}
+
+#yazi{
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+    width: auto;
+    margin-bottom: 0;
+    transition: 0.3s;
+}
+
+#yazi-s:hover{
+    color: black;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+#yazi-s{
+    display: inline-block;
+    position: relative;
+    font-weight: bold;
+    width: auto;
+    color: white;
+    margin-bottom: 0;
+    transition: transform 0.3s;
+}
+.ortala{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 80px;
+    row-gap: 50px;
+    justify-items: flex-end;
+}
+
+.orta{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 80px;
+    justify-items: center;
+}
+#catagory-a:hover{
+    color: red;
+}
+#catagory-a{
+    transition: 0.3s;
+}
+
+#active:hover{
+    color: black !important;
+}
+.altresims{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 80px;
+}
+.bugut{
+    transition: transform 0.3s;
+}
+.bugut:hover{
+    transform: scale(1.1);
+}
+h6{
+    text-align: center;
+}
+.haklar{
+    align-self: flex-end;
+    justify-self: end
+}
+#deneme{
+    text-align: start;
+}
+#denem-yazi{
+    font-weight: bold;
+}
